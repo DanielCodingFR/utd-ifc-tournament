@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IFC Die Tournament • UT Dallas</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><div class="wrap bar"><a href="#bracket" class="brand"><b>IFC</b><span>INTERFRATERNITY COUNCIL<br>UT DALLAS</span></a>
+<nav><a href="#bracket">Bracket</a><a href="#teams">Teams</a><a href="#register">Register</a></nav>
+<button id="admin" class="outline"><svg width="16" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="14" height="10" rx="2"/><path d="M6 8V6a4 4 0 018 0v2M10 12v3"/></svg><span>Admin</span></button></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">UT DALLAS &nbsp; / &nbsp; IFC EVENTS</div>
+<h1>IFC DIE<br><em>TOURNAMENT</em></h1>
+<div class="meta">2 vs 2 <i></i> Single elimination <i></i> 32 teams max</div><img alt="" src="die.svg"></div></section>
+<main class="wrap">
+<div id="notice" role="status"></div><div id="controls"></div>
+<div id="home" hidden>
+<section id="signup" hidden>
+<aside><h2>Team entry</h2><p id="intro"></p><span id="status"></span></aside>
+<div class="sheet"><form id="entry" hidden>
+<label><span>01</span> Team name<input name="name" maxlength="36" required aria-describedby="hint"></label>
+<small id="hint">Only your team name appears on the bracket.</small>
+<label><span>02</span> Captain’s full name<input name="captain" required maxlength="60" autocomplete="name"></label>
+<label><span>03</span> Teammate’s full name<input name="partner" required maxlength="60"></label>
+<label><span>04</span> Captain’s email<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
+<p class="error" role="alert"></p><button>Register team <span>→</span></button></form>
+<div id="receipt" hidden></div></div></section>
+<section id="roster" hidden><div class="row"><h2>Registered teams</h2><b id="count"></b></div><progress max="32" value="0"></progress><div id="list"></div></section></div>
+<section id="board" hidden></section>
+</main><footer class="wrap">UT Dallas Interfraternity Council &nbsp; • &nbsp; Alcohol-free dice toss</footer>
+<dialog><form id="login"><div class="row"><h2>Admin sign in</h2><button type="button" class="outline" id="close">Close</button></div><label>Admin password<input type="password" name="password" required autocomplete="current-password"></label><p class="error" role="alert"></p><button>Sign in</button></form></dialog></body></html>
